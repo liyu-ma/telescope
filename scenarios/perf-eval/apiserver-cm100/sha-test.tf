@@ -1,1 +1,1 @@
-# Fork-only SHA pinning test: revision C.
+# Fork-only SHA pinning test: revision D.
